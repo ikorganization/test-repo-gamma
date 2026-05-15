@@ -1,7 +1,7 @@
-# Phone Compare
+# Recipe Cloud
 
 ## Overview
-Smartphone comparison and review platform.
+Recipe management and meal planning application.
 
 ## Features
 - User-friendly interface
@@ -11,8 +11,8 @@ Smartphone comparison and review platform.
 
 ## Installation
 ```bash
-git clone https://github.com/username/phone-compare.git
-cd phone-compare
+git clone https://github.com/username/recipe-cloud.git
+cd recipe-cloud
 ```
 
 ## Usage
